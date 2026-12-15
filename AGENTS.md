@@ -188,3 +188,10 @@ Prefix PR titles with: `[FIX]`, `[ENH]`, `[DOC]`, `[MAINT]`, `[WIP]`.
 - `[skip doc]` — Skip doc build
 - `[full doc]` — Force full doc build on a PR
 - `[example] name.py` — Build a specific gallery example
+
+<!-- mergegrade:rules -->
+## Code quality (MergeGrade)
+
+Follow the rules in `.mergegrade/ai-rules.md` when you write or change TypeScript or JavaScript or Python in this repository.
+To raise a pull request's MergeGrade grade, follow `.claude/skills/mergegrade-fix/SKILL.md`.
+<!-- /mergegrade:rules -->
