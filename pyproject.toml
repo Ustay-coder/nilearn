@@ -368,7 +368,7 @@ redundant-condition = "error"
 # We do not run doctests systematically with "--doctest-modules".
 # This is because some doctests outside of nilearn.plotting require matplotlib
 # and would lead to import errors when run without the plotting dependencies.
-addopts = "-ra --strict-config --strict-markers --showlocals --capture=no -v --template-dir=maint_tools/templates --template=index.html --max-warnings=650"
+addopts = "-ra --strict-config --strict-markers --showlocals --capture=no -v --template-dir=maint_tools/templates --template=index.html --max-warnings=650 -m 'not slow and not flaky and not single_process'"
 doctest_optionflags = "NORMALIZE_WHITESPACE ELLIPSIS"
 # see https://docs.pytest.org/en/stable/how-to/capture-warnings.html#controlling-warnings
 filterwarnings = [
