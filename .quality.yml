@@ -19,3 +19,4 @@ ignore:
   - "asv_benchmarks/**"
   - "maint_tools/**"
   - "build_tools/**"
+  - "nilearn/_assets/js/niivue.umd.js"
